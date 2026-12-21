@@ -1,0 +1,49 @@
+EXPECTED SAMPLE OUTPUT (not a captured SAP run)
+This project was not executed on a real SAP ABAP runtime while it was prepared.
+The values below were calculated from the sample data in zcl_po_demo.
+Blank lines and spacing in the ADT console may look slightly different.
+------------------------------------------------------------
+
+Purchase Order Analyzer
+Currency: INR
+
+Pending Orders
+PO1002: Shree Industrial Supplies, Office Chair, Qty: 20, Unit Price: INR 7500.00, Total: INR 150000.00, Status: Pending, Date: 2026-01-08
+PO1004: TechParts India, Mechanical Keyboard, Qty: 40, Unit Price: INR 2800.00, Total: INR 112000.00, Status: Pending, Date: 2026-01-15
+PO1007: Nova Electronics, Laptop, Qty: 5, Unit Price: INR 68000.00, Total: INR 340000.00, Status: Pending, Date: 2026-01-22
+
+Delivered Orders
+PO1001: TechParts India, Wireless Mouse, Qty: 50, Unit Price: INR 1200.00, Total: INR 60000.00, Status: Delivered, Date: 2026-01-05
+PO1003: Nova Electronics, Monitor 24 inch, Qty: 15, Unit Price: INR 14500.00, Total: INR 217500.00, Status: Delivered, Date: 2026-01-12
+PO1005: GreenPack Solutions, Packaging Boxes, Qty: 500, Unit Price: INR 45.00, Total: INR 22500.00, Status: Delivered, Date: 2026-01-18
+PO1006: Shree Industrial Supplies, Printer Paper A4 Box, Qty: 100, Unit Price: INR 350.00, Total: INR 35000.00, Status: Delivered, Date: 2026-01-20
+PO1009: TechParts India, USB-C Hub, Qty: 25, Unit Price: INR 3200.00, Total: INR 80000.00, Status: Delivered, Date: 2026-01-28
+
+Vendor-wise Expenditure (Cancelled Orders Excluded)
+V001: TechParts India, Orders: 3, Total: INR 252000.00
+V002: Shree Industrial Supplies, Orders: 2, Total: INR 185000.00
+V003: Nova Electronics, Orders: 2, Total: INR 557500.00
+V004: GreenPack Solutions, Orders: 1, Total: INR 22500.00
+
+High-value Orders Above INR 50000.00 (Cancelled Orders Excluded)
+PO1001: TechParts India, Wireless Mouse, Qty: 50, Unit Price: INR 1200.00, Total: INR 60000.00, Status: Delivered, Date: 2026-01-05
+PO1002: Shree Industrial Supplies, Office Chair, Qty: 20, Unit Price: INR 7500.00, Total: INR 150000.00, Status: Pending, Date: 2026-01-08
+PO1003: Nova Electronics, Monitor 24 inch, Qty: 15, Unit Price: INR 14500.00, Total: INR 217500.00, Status: Delivered, Date: 2026-01-12
+PO1004: TechParts India, Mechanical Keyboard, Qty: 40, Unit Price: INR 2800.00, Total: INR 112000.00, Status: Pending, Date: 2026-01-15
+PO1007: Nova Electronics, Laptop, Qty: 5, Unit Price: INR 68000.00, Total: INR 340000.00, Status: Pending, Date: 2026-01-22
+PO1009: TechParts India, USB-C Hub, Qty: 25, Unit Price: INR 3200.00, Total: INR 80000.00, Status: Delivered, Date: 2026-01-28
+
+Vendor with Highest Expenditure
+V003: Nova Electronics, Total: INR 557500.00
+
+Procurement Summary
+Total Orders: 10
+Pending Orders: 3
+Delivered Orders: 5
+Cancelled Orders: 2
+High-value Orders: 6
+Total Procurement Expenditure: INR 1017000.00
+Top Vendor: Nova Electronics (INR 557500.00)
+
+Validation Demo
+Caught expected validation error: Quantity must be greater than zero for PO9999.
